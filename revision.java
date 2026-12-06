@@ -384,7 +384,7 @@ public class revision {
         }
     }
 }
-    */
+    
 // find union of the sorted Array?
 
 import java.util.*;
@@ -405,5 +405,29 @@ public class revision {
         Collections.sort(union);
         System.out.println(union);
 
+    }
+}
+    */
+   // find union of the sorted Array?
+
+import java.util.*;
+
+public class revision {
+    public static void main(String[] args) {
+        int arr1[] = { 1, 1, 2, 3, 4, 5 };
+        int arr2[] = { 2, 3, 4, 4, 5, 6 };
+        ArrayList<Integer> intersection = new ArrayList<>();
+        for(int i=0; i<arr1.length; i++){
+            for(int j=0; j<arr2.length; j++){
+                if(arr1[i]==arr2[j]){
+                     if(! intersection.contains(arr1[i])){
+                        intersection.add(arr1[i]);
+                     }
+                     break;
+                }
+                
+            }
+        }
+        System.out.println(intersection);
     }
 }
