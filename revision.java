@@ -475,7 +475,7 @@ public class revision {
          System.out.println(ans);
     }
 }
-    */
+    
 // two sum 
 public class revision {
     public static void main(String[] args) {
@@ -494,3 +494,24 @@ public class revision {
         
     }
 }
+    */
+   // two sum 
+   import java.util.*;
+public class revision {
+    public static void main(String[] args) {
+        int arr[] = { 1, 6, 5, 8, 11 };
+        int target = 14;
+        HashMap<Integer,Integer> map = new HashMap<>();
+        for(int i=0; i<arr.length; i++){
+            int required = target - arr[i];
+            if(map.containsKey(required)){
+                System.out.println(required + " " + arr[i]);
+                break;
+            }
+            map.put(arr[i],i);
+        }
+
+    }
+}
+
+
