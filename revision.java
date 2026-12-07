@@ -446,7 +446,7 @@ public class revision {
 
     }
 }
-    */
+    
    // find Missing Number:
 
 public class revision {
@@ -463,5 +463,15 @@ public class revision {
         
     }
 }
-
-
+    */
+// find the number of that appears once,other, Number is twice.
+public class revision {
+    public static void main(String[] args) {
+        int nums[] = { 1, 2, 3, 3, 4, 5, 6 };
+        int ans=0;
+        for(int i=0; i<nums.length; i++){
+            ans = ans^nums[i];
+        }
+         System.out.println(ans);
+    }
+}
