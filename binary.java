@@ -8,7 +8,7 @@ public class binary {
         while (low <= high) {
             int mid = low + (high - low) / 2;
             if (arr[mid] == target) {
-                System.out.println("your target element is found " + mid);
+                System.out.println("your target element is found  " + mid);
                 break;
             } else if (arr[mid] < target) {
                 low = mid + 1;
