@@ -1,7 +1,5 @@
 public class selectionSort {
     public static void main(String[] args) {
-        // Selection Sort:
-
         int arr [] ={4,5,1,2,3,5,4,7,5};
         for(int i=0; i<arr.length-1; i++){
             int smallestIndex = i;
